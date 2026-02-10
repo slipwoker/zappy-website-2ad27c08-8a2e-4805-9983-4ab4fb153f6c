@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bidmach-2ad27c08.zappy5.app/sitemap.xml
